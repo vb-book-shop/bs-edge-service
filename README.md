@@ -2,6 +2,8 @@
 
 BookStore Edge Service – a Spring Cloud Gateway API Gateway service for routing, resilience, and rate limiting across the BookStore microservices ecosystem.
 
+[![Commit Stage](https://github.com/vb-book-shop/bs-edge-service/actions/workflows/commit-stage.yml/badge.svg)](https://github.com/vb-book-shop/bs-edge-service/actions/workflows/commit-stage.yml)
+
 ## 🛠 Tech Stack
 
 - **Java 25**
